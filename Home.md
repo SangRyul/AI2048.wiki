@@ -7,3 +7,8 @@ Welcome to the AI2048 wiki!
 AI 만드는 방식
 https://codemyroad.wordpress.com/2014/05/14/2048-ai-the-intelligent-bot/
 참조
+
+2016.11.25
+first commit
+기본 프로젝트 생성
+뼈대 만들기
